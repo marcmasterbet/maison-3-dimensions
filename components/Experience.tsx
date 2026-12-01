@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { Component, useEffect, useRef, useState, type ReactNode } from "react";
-import { END_LINES, HERO_PRICE_NEW, HERO_PRICE_OLD, HERO_VALIDITY, PORTRAITS, SECTIONS, TEAM, TEAM_TITLE } from "./content";
+import { END_LINES, HERO_PRICE_NEW, HERO_PRICE_OLD, HERO_PRICE_TAX, HERO_VALIDITY, PORTRAITS, SECTIONS, TEAM, TEAM_TITLE } from "./content";
 import { layout, orbit, PITCH_MAX, PITCH_MIN, scroll, scrollToSection, sectionHeight } from "./scroll";
 
 const Scene = dynamic(() => import("./Scene"), { ssr: false });
@@ -246,7 +246,7 @@ export default function Experience() {
                 )}
                 {isHero && (
                   <p className="price">
-                    <s className="price-old">{HERO_PRICE_OLD}</s> <strong className="price-new">{HERO_PRICE_NEW}</strong>
+                    <s className="price-old">{HERO_PRICE_OLD}</s> <strong className="price-new">{HERO_PRICE_NEW}</strong> <span className="price-tax">{HERO_PRICE_TAX}</span>
                   </p>
                 )}
                 {isHero && <p className="validity">{HERO_VALIDITY}</p>}

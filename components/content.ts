@@ -6,9 +6,10 @@ export const ADDRESS = "Les bureaux de l'Arche, 13090 Aix-en-Provence";
 // Écran d'accueil (message de l'agence au prospect)
 // Lien du bouton : à remplacer par votre page de contact / prise de rendez-vous.
 export const HERO_CTA_URL = "#";
-export const HERO_PRICE_OLD = "1 500 €";
+export const HERO_PRICE_OLD = "1 500 € TTC";
 export const HERO_PRICE_NEW = "750 €";
-export const HERO_VALIDITY = "Offre valable du 10 au 17 décembre 2026";
+export const HERO_PRICE_TAX = "TTC";
+export const HERO_VALIDITY = "Offre valable pour toute commande passée entre le 10 et le 17 décembre 2026 inclus";
 export const HERO_CTA_LABEL = "Je découvre les possibilités gratuitement";
 
 // Écran de fin (message de l'agence)
