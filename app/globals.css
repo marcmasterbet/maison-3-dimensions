@@ -222,9 +222,13 @@ h2 { font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02e
 .panel-hero { justify-content: center; align-items: flex-start; padding-top: clamp(98px, 12.5vh, 132px); }
 .panel-hero .card-lg { width: 100%; padding: 0; text-align: center; }
 .panel-hero h1 { white-space: nowrap; font-size: clamp(40px, min(5vw, 8.2vh), 84px); letter-spacing: -0.035em; }
-.panel-hero .lead { margin: 14px auto 0; max-width: 46em; font-size: clamp(16px, min(1.2vw, 2.2vh), 20px); color: #c9d4e8; text-wrap: balance; }
+.panel-hero .lead { margin: 14px auto 0; max-width: 46em; font-size: clamp(18px, min(1.6vw, 2.8vh), 26px); font-weight: 600; color: #c9d4e8; text-wrap: balance; }
 .panel-hero .tagline { margin: 12px auto 0; font-style: italic; font-weight: 600; font-size: clamp(15px, min(1.1vw, 2vh), 18px); color: var(--ink); text-wrap: balance; }
 .panel-hero .actions { justify-content: center; margin-top: 20px; }
+.panel-hero .price { margin: 14px auto 0; display: flex; justify-content: center; align-items: baseline; gap: 0.5em; }
+.panel-hero .price-old { font-size: clamp(20px, min(1.8vw, 3vh), 30px); color: #c9d4e8; opacity: 0.75; text-decoration-thickness: 2px; }
+.panel-hero .validity { margin: 6px auto 0; font-size: clamp(14px, min(1vw, 1.9vh), 16px); font-weight: 600; color: var(--ink); }
+.panel-hero .price-new { font-size: clamp(32px, min(3.2vw, 5.5vh), 56px); font-weight: 800; color: var(--accent); letter-spacing: -0.02em; }
 
 .panel-hero .scroll-hint { left: clamp(18px, 5vw, 72px); transform: none; align-items: flex-start; }
 
@@ -281,6 +285,10 @@ h2 { font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02e
   .panel-hero .lead { margin-top: 10px; font-size: clamp(12.5px, 3.5vw, 16px); line-height: 1.5; max-width: 34em; }
   .panel-hero .tagline { margin-top: 8px; font-size: clamp(12.5px, 3.4vw, 15px); }
   .panel-hero .actions { margin-top: 14px; }
+  .panel-hero .price { margin-top: 10px; }
+  .panel-hero .price-old { font-size: 18px; }
+  .panel-hero .price-new { font-size: 30px; }
+  .panel-hero .validity { font-size: 13px; }
   .panel-hero .btn { height: 46px; padding: 0 20px; font-size: 14px; }
 }
 

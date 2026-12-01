@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { Component, useEffect, useRef, useState, type ReactNode } from "react";
-import { END_LINES, HERO_CTA_LABEL, HERO_CTA_URL, HERO_TAGLINE, PORTRAITS, SECTIONS, TEAM, TEAM_TITLE } from "./content";
+import { END_LINES, HERO_PRICE_NEW, HERO_PRICE_OLD, HERO_VALIDITY, PORTRAITS, SECTIONS, TEAM, TEAM_TITLE } from "./content";
 import { layout, orbit, PITCH_MAX, PITCH_MIN, scroll, scrollToSection, sectionHeight } from "./scroll";
 
 const Scene = dynamic(() => import("./Scene"), { ssr: false });
@@ -244,14 +244,12 @@ export default function Experience() {
                     ))}
                   </ul>
                 )}
-                {isHero && <p className="tagline">{HERO_TAGLINE}</p>}
                 {isHero && (
-                  <div className="actions">
-                    <a className="btn btn-primary" href={HERO_CTA_URL}>
-                      {HERO_CTA_LABEL}
-                    </a>
-                  </div>
+                  <p className="price">
+                    <s className="price-old">{HERO_PRICE_OLD}</s> <strong className="price-new">{HERO_PRICE_NEW}</strong>
+                  </p>
                 )}
+                {isHero && <p className="validity">{HERO_VALIDITY}</p>}
                 {isHero && (
                   <p className="rotate-note">
                     <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden>

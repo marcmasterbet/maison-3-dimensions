@@ -6,7 +6,9 @@ export const ADDRESS = "Les bureaux de l'Arche, 13090 Aix-en-Provence";
 // Écran d'accueil (message de l'agence au prospect)
 // Lien du bouton : à remplacer par votre page de contact / prise de rendez-vous.
 export const HERO_CTA_URL = "#";
-export const HERO_TAGLINE = "Une maison pour l'exemple. Des possibilités sans limites pour votre métier.";
+export const HERO_PRICE_OLD = "1 500 €";
+export const HERO_PRICE_NEW = "750 €";
+export const HERO_VALIDITY = "Offre valable du 10 au 17 décembre 2026";
 export const HERO_CTA_LABEL = "Je découvre les possibilités gratuitement";
 
 // Écran de fin (message de l'agence)
@@ -33,9 +35,9 @@ export const SECTIONS: Section[] = [
     id: "accueil",
     index: "",
     short: "Accueil",
-    title: "Votre site n'a plus de limites",
+    title: "Cadeau de Noël",
     text:
-      "Voici une maquette 3D interactive, créée spécialement pour vous, qui illustre ce que nous sommes capables de réaliser pour votre futur site internet.",
+      "Offre de 50 % sur une landing page",
   },
   {
     id: "humidite",
